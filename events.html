@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events | SAU</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">SAU <span>Hub</span></a>
+      <button class="hamburger" aria-label="Toggle navigation">☰</button>
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="clubs.html">Clubs</a></li>
+          <li><a href="events.html" class="active">Events</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contacts.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <h1 class="section-title">Upcoming Events</h1>
+    <p class="section-subtitle">Stay updated with workshops, festivals, and campus activities.</p>
+    
+    <div class="search-bar">
+      <input type="text" id="event-search" placeholder="Search events...">
+      <div class="filter-btns">
+        <button class="category-btn active" data-filter="all">All</button>
+        <button class="category-btn" data-filter="workshop">Workshops</button>
+        <button class="category-btn" data-filter="festival">Festivals</button>
+        <button class="category-btn" data-filter="sports">Sports</button>
+      </div>
+    </div>
+
+    <div class="grid-container">
+      <div class="card event-card" data-category="workshop">
+        <img src="https://placehold.co/600x400/1e3a8a/ffffff?text=Web+Dev+Workshop" alt="Event">
+        <div class="card-content">
+          <span class="card-tag">Workshop</span>
+          <h3>Intro to Full-Stack Development</h3>
+          <p><strong>📅 May 12, 2026</strong> | ⏰ 10:00 AM - 2:00 PM</p>
+          <p>A hands-on session covering HTML, CSS, JS, and backend basics.</p>
+        </div>
+      </div>
+      <div class="card event-card" data-category="festival">
+        <img src="https://placehold.co/600x400/0d9488/ffffff?text=Cultural+Fest" alt="Event">
+        <div class="card-content">
+          <span class="card-tag">Festival</span>
+          <h3>SAU Spring Cultural Fest</h3>
+          <p><strong>📅 May 20, 2026</strong> | ⏰ All Day</p>
+          <p>Music, food, dance performances, and art exhibitions across campus.</p>
+        </div>
+      </div>
+      <div class="card event-card" data-category="sports">
+        <img src="https://placehold.co/600x400/3b82f6/ffffff?text=Inter+Uni+Cricket" alt="Event">
+        <div class="card-content">
+          <span class="card-tag">Sports</span>
+          <h3>Inter-University Cricket Tournament</h3>
+          <p><strong>📅 June 05, 2026</strong> | ⏰ 9:00 AM - 5:00 PM</p>
+          <p>Competitive matches featuring top South Asian university teams.</p>
+        </div>
+      </div>
+      <div class="card event-card" data-category="workshop">
+        <img src="https://placehold.co/600x400/8b5cf6/ffffff?text=Design+Thinking" alt="Event">
+        <div class="card-content">
+          <span class="card-tag">Workshop</span>
+          <h3>Design Thinking Bootcamp</h3>
+          <p><strong>📅 June 15, 2026</strong> | ⏰ 1:00 PM - 4:00 PM</p>
+          <p>Learn user-centric problem solving and rapid prototyping techniques.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col"><h4>SAU Hub</h4><p style="color: #cbd5e1;">Centralized platform for clubs, societies, and events at South Asian University.</p></div>
+      <div class="footer-col"><h4>Quick Links</h4><a href="index.html">Home</a><a href="clubs.html">Clubs</a><a href="events.html">Events</a><a href="contact.html">Contact</a></div>
+      <div class="footer-col"><h4>Connect</h4><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 South Asian University Hub. All rights reserved.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
